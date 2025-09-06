@@ -1,0 +1,247 @@
+/* Global Styles */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+body {
+
+  background: #f9f9f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+/* Header */
+
+header {
+
+  background: #2c3e50;
+
+  color: lightblue;
+
+  padding: 20px 0;
+
+  text-align: center;
+
+}
+
+header h1 {
+
+  font-size: 2.2rem;
+
+}
+
+header p {
+
+  font-size: 1.1rem;
+
+  margin-top: 5px;
+
+}
+
+nav {
+
+  margin-top: 10px;
+
+}
+
+nav a {
+
+  color: lightblue;
+
+  margin: 0 15px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+  transition: color 0.3s ease;
+
+}
+
+nav a:hover {
+
+  color: #1abc9c;
+
+}
+
+/* About Section */
+
+.about {
+
+  padding: 40px;
+
+  max-width: 900px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+/* Skills Section */
+
+.skills {
+
+  background: #ecf0f1;
+
+  padding: 40px;
+
+  text-align: center;
+
+}
+
+.skills ul {
+
+  list-style: none;
+
+  margin-top: 20px;
+
+}
+
+.skills li {
+
+  display: inline-block;
+
+  margin: 10px 20px;
+
+  padding: 10px 15px;
+
+  background: #3498db;
+
+  color: #fff;
+
+  border-radius: 8px;
+
+  transition: transform 0.3s ease;
+
+}
+
+.skills li:hover {
+
+  transform: scale(1.1);
+
+}
+
+/* Projects Section */
+
+.projects {
+
+  padding: 40px;
+
+  text-align: center;
+
+}
+
+.projects a {
+
+  display: inline-block;
+
+  margin-top: 15px;
+
+  padding: 10px 20px;
+
+  background: #1abc9c;
+
+  color: #fff;
+
+  text-decoration: none;
+
+  border-radius: 8px;
+
+  transition: background 0.3s ease;
+
+}
+
+.projects a:hover {
+
+  background: #16a085;
+
+}
+
+/* Contact Section */
+
+.contact {
+
+  background: #ecf0f1;
+
+  padding: 40px;
+
+  text-align: center;
+
+}
+
+.contact form {
+
+  max-width: 600px;
+
+  margin: auto;
+
+}
+
+.contact input,
+
+.contact textarea {
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin: 10px 0;
+
+  border: 1px solid #ccc;
+
+  border-radius: 6px;
+
+}
+
+.contact button {
+
+  padding: 12px 25px;
+
+  background: #2c3e50;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  transition: background 0.3s ease;
+
+}
+
+.contact button:hover {
+
+  background: #1abc9c;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #2c3e50;
+
+  color: lightblue;
+
+  text-align: center;
+
+  padding: 15px;
+
+  margin-top: 20px;
+
+}
